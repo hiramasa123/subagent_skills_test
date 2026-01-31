@@ -1,0 +1,2 @@
+# subagent_skills_test
+mainのagentからsubagentを呼び出し更にsubagentを呼び出すテスト。ついでにskillsもテストしてみる。
